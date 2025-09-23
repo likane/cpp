@@ -5,26 +5,33 @@ using namespace std;
 int main()
 {
     int a, b;
-    cout << "Enter a: " << endl;
-    cin >> a;
+    int var = 5;
+    a = 20;
+    cout << &var << endl;
+    cout << *&var << endl;
 
-    cout << "Enter b: " << endl;
-    cin >> b;
+    int *p;
 
-    if (a > b)
-        cout << a << " > " << b << endl;
+    p = &var;
 
-    int x = 50;
+    cout << p << endl;
+    cout << *p << endl;
 
-    switch (x)
-    {
-    case 0:
-        cout << "Printed when x is 0" << endl;
-    case 50:
-        cout << "Printed when x is 50" << endl;
-    default:
-        cout << "Default case" << endl;
-    }
+    *p = 20;
+
+    p = &a;
+
+    int *const p2 = &var; // constant pointer
+
+    int ord = 10;
+
+    int *ord_p = &ord;
+
+    cout << "ord" << ord << endl;        // integer value
+    cout << "&ord " << &ord << endl;     // integer value
+    cout << "ord_p " << ord_p << endl;   // address
+    cout << "*ord_p " << *ord_p << endl; // integer value from pointed place
+    cout << "&ord_p " << &ord_p << endl; // address of pointer itself
 
     return 0;
 }
