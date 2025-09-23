@@ -14,6 +14,11 @@ double power(double, int); // totally valid, computer will know which one to use
 // loops and functions
 void initMenu();
 void menuDecision(int);
+double areaCircle(double);
+double areaSquare(double);
+double areaRectangle(double, double);
+double areaTriangle(double, double);
+#define PI = 3.14;
 // functions / Methods
 int main()
 {
@@ -32,7 +37,7 @@ int main()
 
 void welcome()
 {
-    cout << "Hello, welcome in my progrma" << endl;
+    cout << "Hello, welcome in my program" << endl;
 }
 
 bool isNumber(string tmp)
@@ -100,11 +105,37 @@ void initMenu()
 
 void menuDecision(int choice)
 {
+    double r, a, b, h;
     switch (choice)
     {
     case 1:
+        cout << "enter the radius: " << endl;
+        cin >> r;
+        areaCircle(r);
         break;
     case 2:
+        cout << "enter the radius: " << endl;
+        cin >> a;
+        areaCircle(a);
         break;
+    case 3:
+        cout << "enter the radius: " << endl;
+        cin >> b;
+        areaCircle(b);
+        break;
+    case 4:
+        cout << "enter the radius: " << endl;
+        cin >> h;
+        areaCircle(h);
+        break;
+    default:
+        cout << "make a selection" << endl;
     }
+}
+
+double areaCircle(double)
+{
+    double result = PI * r * r;
+    cout << "area of a circle that radius is: " << result << endl;
+    return result;
 }
